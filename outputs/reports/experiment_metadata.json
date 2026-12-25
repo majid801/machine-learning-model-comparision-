@@ -1,0 +1,12 @@
+{
+  "dataset": "Wisconsin Diagnostic Breast Cancer",
+  "source": "scikit-learn load_breast_cancer (UCI dataset)",
+  "records": 569,
+  "features": 30,
+  "train_records": 455,
+  "test_records": 114,
+  "validation": "5-fold StratifiedKFold on training partition",
+  "holdout": "80/20 stratified split; random_state=42",
+  "selected_model": "Logistic Regression",
+  "selection_metric": "highest held-out test F1 for this educational comparison"
+}
