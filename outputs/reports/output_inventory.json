@@ -1,38 +1,13 @@
 [
-  {
-    "file": "outputs/charts/best_model_confusion_matrix.png",
-    "bytes": 32979
-  },
-  {
-    "file": "outputs/charts/best_model_learning_curve.png",
-    "bytes": 50340
-  },
-  {
-    "file": "outputs/charts/class_distribution.png",
-    "bytes": 25932
-  },
-  {
-    "file": "outputs/charts/model_comparison.png",
-    "bytes": 64023
-  },
-  {
-    "file": "outputs/charts/roc_curves.png",
-    "bytes": 84715
-  },
-  {
-    "file": "outputs/reports/best_model_classification_report.json",
-    "bytes": 634
-  },
-  {
-    "file": "outputs/reports/experiment_metadata.json",
-    "bytes": 442
-  },
-  {
-    "file": "outputs/reports/model_comparison.csv",
-    "bytes": 1299
-  },
-  {
-    "file": "outputs/reports/model_selection_summary.md",
-    "bytes": 2100
-  }
+  "OUTPUTS/charts/best_model_confusion_matrix.png",
+  "OUTPUTS/charts/best_model_learning_curve.png",
+  "OUTPUTS/charts/class_distribution.png",
+  "OUTPUTS/charts/model_comparison.png",
+  "OUTPUTS/charts/roc_curves.png",
+  "OUTPUTS/reports/classification_report.json",
+  "OUTPUTS/reports/experiment_metadata.json",
+  "OUTPUTS/reports/model_comparison.csv",
+  "OUTPUTS/reports/model_selection_summary.md",
+  "OUTPUTS/reports/output_inventory.json",
+  "data/breast_cancer_wisconsin.csv"
 ]

@@ -1,0 +1,11 @@
+EXECUTION STATUS (verified 29 December 2026)
+
+Verified on: Linux, Python 3.11.4, fresh virtual environment from requirements.txt
+  [OK] pip install -r requirements.txt
+  [OK] python main.py - five models, cross-validation, selection, charts, reports
+  [OK] python -m unittest discover -s tests -v - 6 tests, OK
+  [OK] Windows 64-bit / Python 3.11 packages exist for all requirements (download check)
+
+NOT verified: running on Windows itself, including run_project.bat and run_tests.bat.
+Screenshots: not included (see OUTPUTS/screenshots/SCREENSHOTS_TO_CAPTURE.md)
+Video: animated educational demonstration with captions, no audio, not a live recording

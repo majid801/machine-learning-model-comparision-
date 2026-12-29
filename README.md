@@ -1,40 +1,28 @@
-# Task 3: Machine Learning Model Development and Comparison
+# Task 3: Machine Learning Model Comparison
 
-## Objective
-Train and compare multiple classification algorithms for a practical binary classification problem.
+Compares Logistic Regression, Decision Tree, Random Forest, SVM and Gradient Boosting on the Wisconsin Breast Cancer dataset (569 records, 30 features).
 
-## Dataset
-Wisconsin Diagnostic Breast Cancer dataset, accessed through scikit-learn's built-in dataset loader. It contains 569 records, 30 numerical features and two diagnosis classes (malignant and benign). Running the pipeline exports a CSV copy to `data/`.
+**Selection rule:** highest mean F1 in 5-fold stratified cross-validation on the 80% training data. The 20% test set is only used to report. Positive class: malignant.
 
-## Algorithms
-- Logistic Regression
-- Decision Tree
-- Random Forest
-- Support Vector Machine (RBF)
-- Gradient Boosting
+**Result:** Logistic Regression (CV F1 0.9640, test accuracy 0.9649, test recall 0.9286).
 
-## Methodology
-- Stratified 80/20 train-test split.
-- Five-fold StratifiedKFold validation on the training partition.
-- Imputation and scaling are placed inside model pipelines to prevent preprocessing leakage.
-- Compare accuracy, precision, recall, F1-score and ROC-AUC.
-- Inspect train/validation performance, generalization gap and learning curve for overfitting or underfitting.
-- Select the model based on held-out test F1 for this educational comparison.
-
-## Run on Windows
+## Run (Windows CMD)
 ```cmd
-python -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
+python -m venv venv
+venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
-```
-Run tests:
-```cmd
 python -m unittest discover -s tests -v
 ```
 
-## Outputs
-The `outputs/charts` folder contains model comparison, confusion matrix, ROC curves, learning curve and class distribution images. The `outputs/reports` folder contains model metrics, classification report, experiment metadata and model selection summary.
+## Folders
+| Folder | Content |
+|---|---|
+| src | Machine Learning code |
+| tests | Unit tests |
+| data | Dataset CSV |
+| DOCUMENTATION | Eight explanation files; start with 01 |
+| OUTPUTS | Charts, reports, images, screenshot checklist |
+| VIDEO | Walkthrough video and narration script |
 
-**Important:** This project is for learning only and is not a medical diagnostic tool. Clinical use requires independent validation, calibration, threshold analysis and professional oversight.
+Student project only. Not a medical diagnostic tool.
